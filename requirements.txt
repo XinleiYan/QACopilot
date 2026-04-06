@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+streamlit
+langchain
+langchain-openai
+chromadb
+python-dotenv
+pypdf
+tiktoken
+duckduckgo-search
+sentence-transformers
+langgraph
+rank-bm25
